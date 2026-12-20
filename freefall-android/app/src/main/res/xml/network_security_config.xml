@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ws:// (cleartext) is allowed at the OS level so you can reach a brain over an SSH tunnel,
+  Tailscale or your own LAN. The app itself refuses ws:// to anything but localhost unless you
+  turn on "Allow unencrypted" in the app. Use wss:// for anything that crosses the internet.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
